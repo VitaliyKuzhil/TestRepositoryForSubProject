@@ -1,0 +1,3 @@
+[submodule "sprint-09/Test_repo_for_netlify"]
+	path = sprint-09/Test_repo_for_netlify
+	url = git@github.com:VitaliyKuzhil/Test_repo_for_netlify.git
